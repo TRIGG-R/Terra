@@ -55,7 +55,7 @@ Settings are saved in `setup.txt`, parameters in `state3.txt`.
 make            # Mac build for testing
 make shot       # BMP screenshot (hidden window)
 make arm64      # cross build in Docker (ubuntu:20.04, arm64)
-make deploy     # copy to Tools/tg5040/GRAIN.pak over SSH
+make deploy     # copy to Tools/tg5040/TERRA.pak over SSH
 ```
 
 The renderer is OpenGL ES 2 loaded at run time. If it cannot start, `launch.sh` falls back to `legacy/grain-sdl.elf` (the older SDL renderer).

@@ -2,7 +2,7 @@
 SRC   = src/main.c src/grain.c src/fx.c src/aout.c src/midi.c src/gfx.c
 HOST ?= root@10.0.0.189
 SSH   = ssh -i ~/.ssh/id_ed25519_40xxv
-PAK   = /mnt/SDCARD/Tools/tg5040/GRAIN.pak
+PAK   = /mnt/SDCARD/Tools/tg5040/TERRA.pak
 
 build/grain: $(SRC) src/grain.h src/aout.h src/fx.h src/midi.h src/gfx.h
 	@mkdir -p build
